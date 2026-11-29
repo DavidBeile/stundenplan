@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-17",
+ "stand": "2026-11-29",
  "faecher": [
   {
    "fach": "Einführung in die VWL",
@@ -431,7 +431,7 @@
    "fach": "Mikroökonomik",
    "prozent": 0,
    "folien_fertig": 0,
-   "folien_gesamt": 181,
+   "folien_gesamt": 216,
    "klausur": "2027-02-25",
    "naechstes": "01 Einführung",
    "kapitel": [
@@ -464,6 +464,12 @@
      "thema": "Marktnachfrage und Konsumentenrente",
      "status": "⬜",
      "folien": 30
+    },
+    {
+     "nr": "06",
+     "thema": "Technologie",
+     "status": "⬜",
+     "folien": 35
     }
    ]
   }
