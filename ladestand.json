@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-06",
  "faecher": [
   {
    "fach": "Einführung in die VWL",
@@ -431,7 +431,7 @@
    "fach": "Mikroökonomik",
    "prozent": 0,
    "folien_fertig": 0,
-   "folien_gesamt": 216,
+   "folien_gesamt": 268,
    "klausur": "2027-02-25",
    "naechstes": "01 Einführung",
    "kapitel": [
@@ -470,6 +470,12 @@
      "thema": "Technologie",
      "status": "⬜",
      "folien": 35
+    },
+    {
+     "nr": "07",
+     "thema": "Kostenminimierung",
+     "status": "⬜",
+     "folien": 52
     }
    ]
   }
