@@ -255,8 +255,8 @@
   },
   {
    "fach": "Data Science 2",
-   "prozent": 4,
-   "folien_fertig": 16,
+   "prozent": 15,
+   "folien_fertig": 60,
    "folien_gesamt": 397,
    "klausur": "2027-02-10",
    "naechstes": "02 Zufallsvorgänge und Wahrscheinlichkeiten",
@@ -270,7 +270,7 @@
     {
      "nr": "02",
      "thema": "Zufallsvorgänge und Wahrscheinlichkeiten",
-     "status": "⬜",
+     "status": "🟡",
      "folien": 87
     },
     {
