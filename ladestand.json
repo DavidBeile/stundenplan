@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-06",
+ "stand": "2026-12-14",
  "faecher": [
   {
    "fach": "Einführung in die VWL",
@@ -255,16 +255,16 @@
   },
   {
    "fach": "Data Science 2",
-   "prozent": 0,
-   "folien_fertig": 0,
+   "prozent": 4,
+   "folien_fertig": 16,
    "folien_gesamt": 397,
    "klausur": "2027-02-10",
-   "naechstes": "01 Einleitung",
+   "naechstes": "02 Zufallsvorgänge und Wahrscheinlichkeiten",
    "kapitel": [
     {
      "nr": "01",
      "thema": "Einleitung",
-     "status": "⬜",
+     "status": "🟩",
      "folien": 16
     },
     {
