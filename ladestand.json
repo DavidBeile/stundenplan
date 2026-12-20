@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-20",
  "faecher": [
   {
    "fach": "Einführung in die VWL",
@@ -309,7 +309,7 @@
    "fach": "Willkommen zur BWL",
    "prozent": 0,
    "folien_fertig": 0,
-   "folien_gesamt": 532,
+   "folien_gesamt": 577,
    "klausur": "2027-02-18",
    "naechstes": "A-01 Allgemeine BWL: Einführung ins Modul + Grundverständnis der BWL",
    "kapitel": [
@@ -372,6 +372,12 @@
      "thema": "Spezielle BWL: Entrepreneurship",
      "status": "⬜",
      "folien": 50
+    },
+    {
+     "nr": "A-06",
+     "thema": "Allgemeine BWL: Was KI für die BWL bedeutet",
+     "status": "⬜",
+     "folien": 45
     }
    ]
   },
@@ -431,7 +437,7 @@
    "fach": "Mikroökonomik",
    "prozent": 0,
    "folien_fertig": 0,
-   "folien_gesamt": 268,
+   "folien_gesamt": 296,
    "klausur": "2027-02-25",
    "naechstes": "01 Einführung",
    "kapitel": [
@@ -476,6 +482,12 @@
      "thema": "Kostenminimierung",
      "status": "⬜",
      "folien": 52
+    },
+    {
+     "nr": "08",
+     "thema": "Monopol",
+     "status": "⬜",
+     "folien": 28
     }
    ]
   }
